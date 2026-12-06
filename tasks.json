@@ -1,0 +1,272 @@
+[
+  {
+    "task_id": "vtf_001",
+    "image_path": "images/chart_001.png",
+    "reasoning_type": "multi_step_aggregation",
+    "question": "Which metric series has the highest cumulative total across Q1 through Q4, and what is that exact sum? Answer as '<Series>, <Sum>'.",
+    "ground_truth_answer": "Alpha Core, 245",
+    "underlying_data": {
+      "Alpha Core": [
+        76,
+        39,
+        85,
+        45
+      ],
+      "Beta Cloud": [
+        48,
+        27,
+        46,
+        77
+      ],
+      "Gamma Edge": [
+        26,
+        54,
+        62,
+        26
+      ]
+    }
+  },
+  {
+    "task_id": "vtf_002",
+    "image_path": "images/chart_002.png",
+    "reasoning_type": "temporal_delta_comparison",
+    "question": "Which metric series experienced the largest numerical decrease from Q2 to Q3, and by how many units did it decrease? Answer as '<Series>, <Units>'.",
+    "ground_truth_answer": "Gamma Edge, 45",
+    "underlying_data": {
+      "Alpha Core": [
+        88,
+        84,
+        45,
+        57
+      ],
+      "Beta Cloud": [
+        82,
+        46,
+        73,
+        83
+      ],
+      "Gamma Edge": [
+        66,
+        84,
+        39,
+        86
+      ]
+    }
+  },
+  {
+    "task_id": "vtf_003",
+    "image_path": "images/chart_003.png",
+    "reasoning_type": "multi_step_aggregation",
+    "question": "Which metric series has the highest cumulative total across Q1 through Q4, and what is that exact sum? Answer as '<Series>, <Sum>'.",
+    "ground_truth_answer": "Alpha Core, 318",
+    "underlying_data": {
+      "Alpha Core": [
+        86,
+        71,
+        86,
+        75
+      ],
+      "Beta Cloud": [
+        79,
+        88,
+        27,
+        75
+      ],
+      "Gamma Edge": [
+        31,
+        45,
+        63,
+        42
+      ]
+    }
+  },
+  {
+    "task_id": "vtf_004",
+    "image_path": "images/chart_004.png",
+    "reasoning_type": "temporal_delta_comparison",
+    "question": "Which metric series experienced the largest numerical decrease from Q2 to Q3, and by how many units did it decrease? Answer as '<Series>, <Units>'.",
+    "ground_truth_answer": "Alpha Core, 46",
+    "underlying_data": {
+      "Alpha Core": [
+        28,
+        84,
+        38,
+        33
+      ],
+      "Beta Cloud": [
+        77,
+        26,
+        84,
+        68
+      ],
+      "Gamma Edge": [
+        32,
+        71,
+        59,
+        60
+      ]
+    }
+  },
+  {
+    "task_id": "vtf_005",
+    "image_path": "images/chart_005.png",
+    "reasoning_type": "multi_step_aggregation",
+    "question": "Which metric series has the highest cumulative total across Q1 through Q4, and what is that exact sum? Answer as '<Series>, <Sum>'.",
+    "ground_truth_answer": "Beta Cloud, 271",
+    "underlying_data": {
+      "Alpha Core": [
+        74,
+        28,
+        26,
+        30
+      ],
+      "Beta Cloud": [
+        78,
+        28,
+        78,
+        87
+      ],
+      "Gamma Edge": [
+        42,
+        68,
+        58,
+        86
+      ]
+    }
+  },
+  {
+    "task_id": "vtf_006",
+    "image_path": "images/chart_006.png",
+    "reasoning_type": "temporal_delta_comparison",
+    "question": "Which metric series experienced the largest numerical decrease from Q2 to Q3, and by how many units did it decrease? Answer as '<Series>, <Units>'.",
+    "ground_truth_answer": "Alpha Core, 33",
+    "underlying_data": {
+      "Alpha Core": [
+        38,
+        72,
+        39,
+        86
+      ],
+      "Beta Cloud": [
+        64,
+        77,
+        48,
+        50
+      ],
+      "Gamma Edge": [
+        84,
+        65,
+        53,
+        39
+      ]
+    }
+  },
+  {
+    "task_id": "vtf_007",
+    "image_path": "images/chart_007.png",
+    "reasoning_type": "multi_step_aggregation",
+    "question": "Which metric series has the highest cumulative total across Q1 through Q4, and what is that exact sum? Answer as '<Series>, <Sum>'.",
+    "ground_truth_answer": "Alpha Core, 216",
+    "underlying_data": {
+      "Alpha Core": [
+        69,
+        89,
+        33,
+        25
+      ],
+      "Beta Cloud": [
+        32,
+        87,
+        35,
+        32
+      ],
+      "Gamma Edge": [
+        59,
+        59,
+        57,
+        29
+      ]
+    }
+  },
+  {
+    "task_id": "vtf_008",
+    "image_path": "images/chart_008.png",
+    "reasoning_type": "temporal_delta_comparison",
+    "question": "Which metric series experienced the largest numerical decrease from Q2 to Q3, and by how many units did it decrease? Answer as '<Series>, <Units>'.",
+    "ground_truth_answer": "Alpha Core, 21",
+    "underlying_data": {
+      "Alpha Core": [
+        65,
+        52,
+        31,
+        36
+      ],
+      "Beta Cloud": [
+        58,
+        57,
+        72,
+        47
+      ],
+      "Gamma Edge": [
+        86,
+        61,
+        68,
+        59
+      ]
+    }
+  },
+  {
+    "task_id": "vtf_009",
+    "image_path": "images/chart_009.png",
+    "reasoning_type": "multi_step_aggregation",
+    "question": "Which metric series has the highest cumulative total across Q1 through Q4, and what is that exact sum? Answer as '<Series>, <Sum>'.",
+    "ground_truth_answer": "Gamma Edge, 267",
+    "underlying_data": {
+      "Alpha Core": [
+        89,
+        71,
+        27,
+        25
+      ],
+      "Beta Cloud": [
+        29,
+        38,
+        51,
+        33
+      ],
+      "Gamma Edge": [
+        39,
+        66,
+        75,
+        87
+      ]
+    }
+  },
+  {
+    "task_id": "vtf_010",
+    "image_path": "images/chart_010.png",
+    "reasoning_type": "temporal_delta_comparison",
+    "question": "Which metric series experienced the largest numerical decrease from Q2 to Q3, and by how many units did it decrease? Answer as '<Series>, <Units>'.",
+    "ground_truth_answer": "Gamma Edge, 31",
+    "underlying_data": {
+      "Alpha Core": [
+        76,
+        28,
+        47,
+        39
+      ],
+      "Beta Cloud": [
+        67,
+        53,
+        60,
+        37
+      ],
+      "Gamma Edge": [
+        56,
+        83,
+        52,
+        90
+      ]
+    }
+  }
+]

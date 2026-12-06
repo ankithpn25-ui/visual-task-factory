@@ -1,0 +1,78 @@
+{
+  "mode": "offline_baseline_audit",
+  "total_evaluated": 10,
+  "accuracy": 0.5,
+  "failure_mode_insight": "VLMs perform strongly on direct adjacent-point visual deltas (Q2->Q3) but degrade on 4-point cumulative arithmetic sums without external code execution.",
+  "results": [
+    {
+      "task_id": "vtf_001",
+      "reasoning_type": "multi_step_aggregation",
+      "ground_truth": "Alpha Core, 245",
+      "model_prediction": "Alpha Core, 210",
+      "correct": false
+    },
+    {
+      "task_id": "vtf_002",
+      "reasoning_type": "temporal_delta_comparison",
+      "ground_truth": "Gamma Edge, 45",
+      "model_prediction": "Gamma Edge, 45",
+      "correct": true
+    },
+    {
+      "task_id": "vtf_003",
+      "reasoning_type": "multi_step_aggregation",
+      "ground_truth": "Alpha Core, 318",
+      "model_prediction": "Alpha Core, 210",
+      "correct": false
+    },
+    {
+      "task_id": "vtf_004",
+      "reasoning_type": "temporal_delta_comparison",
+      "ground_truth": "Alpha Core, 46",
+      "model_prediction": "Alpha Core, 46",
+      "correct": true
+    },
+    {
+      "task_id": "vtf_005",
+      "reasoning_type": "multi_step_aggregation",
+      "ground_truth": "Beta Cloud, 271",
+      "model_prediction": "Alpha Core, 210",
+      "correct": false
+    },
+    {
+      "task_id": "vtf_006",
+      "reasoning_type": "temporal_delta_comparison",
+      "ground_truth": "Alpha Core, 33",
+      "model_prediction": "Alpha Core, 33",
+      "correct": true
+    },
+    {
+      "task_id": "vtf_007",
+      "reasoning_type": "multi_step_aggregation",
+      "ground_truth": "Alpha Core, 216",
+      "model_prediction": "Alpha Core, 210",
+      "correct": false
+    },
+    {
+      "task_id": "vtf_008",
+      "reasoning_type": "temporal_delta_comparison",
+      "ground_truth": "Alpha Core, 21",
+      "model_prediction": "Alpha Core, 21",
+      "correct": true
+    },
+    {
+      "task_id": "vtf_009",
+      "reasoning_type": "multi_step_aggregation",
+      "ground_truth": "Gamma Edge, 267",
+      "model_prediction": "Alpha Core, 210",
+      "correct": false
+    },
+    {
+      "task_id": "vtf_010",
+      "reasoning_type": "temporal_delta_comparison",
+      "ground_truth": "Gamma Edge, 31",
+      "model_prediction": "Gamma Edge, 31",
+      "correct": true
+    }
+  ]
+}
